@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danny Argoty - Ingeniero de Sistemas</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%232563eb' rx='15'/%3E%3Ctext x='50' y='65' font-size='60' font-weight='bold' fill='white' text-anchor='middle' font-family='Arial, sans-serif'%3ED%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i> Danny Argoty
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#inicio" class="nav-link" data-translate="nav.home">Inicio</a></li>
+                <li class="nav-item"><a href="#sobre-mi" class="nav-link" data-translate="nav.about">Sobre mí</a></li>
+                <li class="nav-item"><a href="#experiencia" class="nav-link" data-translate="nav.experience">Experiencia</a></li>
+                <li class="nav-item"><a href="#educacion" class="nav-link" data-translate="nav.education">Educación</a></li>
+                <li class="nav-item"><a href="#habilidades" class="nav-link" data-translate="nav.skills">Habilidades</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link" data-translate="nav.contact">Contacto</a></li>
+                <li class="nav-item language-selector">
+                    <div class="language-dropdown">
+                        <button class="language-btn" id="languageBtn">
+                            <span id="current-language">ES</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-menu" id="languageMenu">
+                            <a href="#" class="language-option" data-lang="es">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iI0ZDRUMwMyIvPgo8cmVjdCB5PSI5IiB3aWR0aD0iMjQiIGhlaWdodD0iNC41IiBmaWxsPSIjMDA0Q0ZGIi8+CjxyZWN0IHk9IjEzLjUiIHdpZHRoPSIyNCIgaGVpZ2h0PSI0LjUiIGZpbGw9IiNEQzE0M0MiLz4KPC9zdmc+Cg==" alt="ES">
+                                Español
+                            </a>
+                            <a href="#" class="language-option" data-lang="en">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTIiIGN5PSI5IiByPSI5IiBmaWxsPSIjMjEzMjVBIi8+CjxyZWN0IHg9IjMiIHk9IjYiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxLjUiIGZpbGw9IndoaXRlIi8+CjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxLjUiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=" alt="EN">
+                                English
+                            </a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Danny Argoty B.</h1>
+                <p class="hero-subtitle" data-translate="hero.subtitle">Ingeniero de Sistemas | Desarrollador Full Stack</p>
+                <p class="hero-description" data-translate="hero.description">
+                    Especialista en desarrollo web con más de 10 años de experiencia. 
+                    Creo soluciones tecnológicas innovadoras y escalables.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary" data-translate="hero.contact">Contáctame</a>
+                    <a href="assets/CV_DannyArgoty.pdf" target="_blank" download="CV_DannyArgoty.pdf" class="btn btn-download" title="Descargar CV en PDF">
+                        <i class="fas fa-download"></i> <span data-translate="hero.downloadCV">Descargar CV</span>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="#contacto" target="_blank" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/danny-argoty/" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/dannyargoty88" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-tech">
+                <div class="floating-tech-container">
+                    <div class="tech-orbit">
+                        <div class="tech-item" data-tech="Golang">
+                            <i class="fab fa-go"></i>
+                            <span class="tech-label">Go</span>
+                        </div>
+                        <div class="tech-item" data-tech="Angular">
+                            <i class="fab fa-angular"></i>
+                            <span class="tech-label">Angular</span>
+                        </div>
+                        <div class="tech-item" data-tech="JavaScript">
+                            <i class="fab fa-js-square"></i>
+                            <span class="tech-label">JavaScript</span>
+                        </div>
+                        <div class="tech-item" data-tech="React">
+                            <i class="fab fa-react"></i>
+                            <span class="tech-label">React</span>
+                        </div>
+                        <div class="tech-item" data-tech="Node.js">
+                            <i class="fab fa-node-js"></i>
+                            <span class="tech-label">Node.js</span>
+                        </div>
+                        <div class="tech-item" data-tech="PHP">
+                            <i class="fab fa-php"></i>
+                            <span class="tech-label">PHP</span>
+                        </div>
+                        <div class="tech-item" data-tech="Docker">
+                            <i class="fab fa-docker"></i>
+                            <span class="tech-label">Docker</span>
+                        </div>
+                        <div class="tech-item" data-tech="PostgreSQL">
+                            <i class="fas fa-database"></i>
+                            <span class="tech-label">PostgreSQL</span>
+                        </div>
+                        <div class="tech-item" data-tech="Git">
+                            <i class="fab fa-git-alt"></i>
+                            <span class="tech-label">Git</span>
+                        </div>
+                    </div>
+                    <div class="tech-center">
+                        <div class="pulse-effect"></div>
+                        <div class="tech-core">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="particles"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <h2 class="section-title" data-translate="about.title">Sobre mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="about.paragraph1">
+                        Soy un Ingeniero de Sistemas apasionado por la tecnología con más de 10 años de experiencia 
+                        en el análisis, diseño e implementación de soluciones tecnológicas en el contexto empresarial. 
+                        Me destaco por mi enfoque proactivo, capacidad de adaptación, orientación a resultados y 
+                        compromiso con la mejora continua de sistemas críticos.
+                    </p>
+                    <p data-translate="about.paragraph2">
+                        Me caracterizo por mi visión prospectiva, capacidad de adaptación, orientación a resultados 
+                        y compromiso con la mejor ejecución, considerando siempre el impacto técnico como en gestión 
+                        de proyectos y liderazgo de equipos.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p data-translate="about.stats.experience">Años de Experiencia</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p data-translate="about.stats.projects">Proyectos Completados</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p data-translate="about.stats.satisfaction">Satisfacción del Cliente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencia -->
+    <section id="experiencia" class="experience">
+        <div class="container">
+            <h2 class="section-title" data-translate="experience.title">Experiencia Profesional</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job1.dateStart">Julio 2022</span>
+                        <span class="date-end" data-translate="experience.job1.dateCurrent">Actualmente</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job1.title">Processoft, Desarrollador Full Stack</h3>
+                        <p class="experience-description" data-translate="experience.job1.description">
+                            Desarrollo e implementación de soluciones tecnológicas en el software financiero SIFIV2.0. 
+                            Optimización de procesos internos para la gestión de créditos, logrando mayor eficiencia 
+                            y escalabilidad del sistema con arquitectura de microservicios.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job1.achievementsTitle">Logros principales:</h4>
+                            <ul>
+                                <li data-translate="experience.job1.achievement1">Implementación de microservicios con Golang para mejorar escalabilidad</li>
+                                <li data-translate="experience.job1.achievement2">Optimización de consultas de base de datos reduciendo tiempo de respuesta</li>
+                                <li data-translate="experience.job1.achievement3">Desarrollo de APIs REST robustas para integración de sistemas</li>
+                                <li data-translate="experience.job1.achievement4">Implementación de contenedores Docker para despliegues eficientes</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>Golang (Echo, GORM)</li>
+                            <li>NodeJS</li>
+                            <li>Angular</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                            <li>Git</li>
+                            <li>Microservicios</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job2.dateStart">Septiembre 2022</span>
+                        <span class="date-end" data-translate="experience.job2.dateEnd">Febrero 2025</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job2.title">Creaciones e Innovaciones, Desarrollador Freelance</h3>
+                        <p class="experience-description" data-translate="experience.job2.description">
+                            Diseño y mejora de aplicaciones web bajo un modelo de trabajo autónomo. 
+                            Implementación de nuevas funcionalidades alineadas con objetivos del negocio 
+                            y corrección de errores críticos, logrando mayor estabilidad en producción.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job2.achievementsTitle">Proyectos destacados:</h4>
+                            <ul>
+                                <li data-translate="experience.job2.achievement1">Desarrollo de sistemas web empresariales con alta disponibilidad</li>
+                                <li data-translate="experience.job2.achievement2">Implementación de nuevas funcionalidades según necesidades del negocio</li>
+                                <li data-translate="experience.job2.achievement3">Corrección de errores críticos mejorando estabilidad del sistema</li>
+                                <li data-translate="experience.job2.achievement4">Optimización de rendimiento en aplicaciones en producción</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>PHP (Laravel)</li>
+                            <li>NodeJS (NestJS)</li>
+                            <li>VueJS</li>
+                            <li>PostgreSQL</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job3.dateStart">Mayo 2022</span>
+                        <span class="date-end" data-translate="experience.job3.dateEnd">Julio 2022</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job3.title">Nexura, Director de Proyectos - Líder GIS</h3>
+                        <p class="experience-description" data-translate="experience.job3.description">
+                            Implementación de mejoras y automatización de procesos internos. 
+                            Introducción de prácticas DevOps con Azure, optimizando despliegues y monitoreo 
+                            de sistemas de información geográfica.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job3.achievementsTitle">Responsabilidades clave:</h4>
+                            <ul>
+                                <li data-translate="experience.job3.achievement1">Automatización de procesos internos mejorando eficiencia operativa</li>
+                                <li data-translate="experience.job3.achievement2">Implementación de prácticas DevOps con Microsoft Azure</li>
+                                <li data-translate="experience.job3.achievement3">Optimización de despliegues y sistemas de monitoreo</li>
+                                <li data-translate="experience.job3.achievement4">Liderazgo técnico en proyectos de geolocalización</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>PHP (Laravel)</li>
+                            <li>JavaScript</li>
+                            <li>MySQL</li>
+                            <li>Git</li>
+                            <li>Azure</li>
+                            <li>DevOps</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job4.dateStart">Marzo 2022</span>
+                        <span class="date-end" data-translate="experience.job4.dateEnd">Mayo 2022</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job4.title">Colombia Software, Líder de Proyecto</h3>
+                        <p class="experience-description" data-translate="experience.job4.description">
+                            Definición de la estrategia de modernización del software logístico SILOGTRAN, 
+                            incorporando tecnologías innovadoras y mejores prácticas de desarrollo para 
+                            mejorar la eficiencia del sistema.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job4.achievementsTitle">Logros principales:</h4>
+                            <ul>
+                                <li data-translate="experience.job4.achievement1">Modernización completa del sistema logístico SILOGTRAN</li>
+                                <li data-translate="experience.job4.achievement2">Incorporación de tecnologías innovadoras y stack moderno</li>
+                                <li data-translate="experience.job4.achievement3">Implementación de mejores prácticas de desarrollo</li>
+                                <li data-translate="experience.job4.achievement4">Definición de arquitectura escalable para el sistema</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>Python (DRF)</li>
+                            <li>VueJS</li>
+                            <li>PostgreSQL</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job5.dateStart">Septiembre 2019</span>
+                        <span class="date-end" data-translate="experience.job5.dateEnd">Marzo 2022</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job5.title">Colombia Software, Líder de Desarrollo</h3>
+                        <p class="experience-description" data-translate="experience.job5.description">
+                            Coordinación de equipos de desarrollo, asegurando la entrega de proyectos en 
+                            los plazos establecidos. Supervisión técnica y acompañamiento en la adopción 
+                            de nuevas tecnologías.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job5.achievementsTitle">Responsabilidades clave:</h4>
+                            <ul>
+                                <li data-translate="experience.job5.achievement1">Coordinación y liderazgo de equipos multidisciplinarios</li>
+                                <li data-translate="experience.job5.achievement2">Garantía de cumplimiento de plazos y calidad en entregas</li>
+                                <li data-translate="experience.job5.achievement3">Supervisión técnica y mentoring del equipo</li>
+                                <li data-translate="experience.job5.achievement4">Adopción e implementación de nuevas tecnologías</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>PHP (Laravel, Prado)</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                            <li>NodeJS (Express)</li>
+                            <li>PostgreSQL</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start" data-translate="experience.job6.dateStart">Octubre 2011</span>
+                        <span class="date-end" data-translate="experience.job6.dateEnd">Agosto 2019</span>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title" data-translate="experience.job6.title">Colombia Software, Gestor de Desarrollo</h3>
+                        <p class="experience-description" data-translate="experience.job6.description">
+                            Análisis, diseño y desarrollo de software empresarial. Cumplimiento de plazos 
+                            de entrega con foco en la calidad y satisfacción del cliente, desarrollando 
+                            soluciones robustas y escalables.
+                        </p>
+                        <div class="experience-achievements">
+                            <h4 data-translate="experience.job6.achievementsTitle">Logros principales:</h4>
+                            <ul>
+                                <li data-translate="experience.job6.achievement1">Desarrollo de múltiples sistemas empresariales de alta calidad</li>
+                                <li data-translate="experience.job6.achievement2">Cumplimiento consistente de plazos de entrega</li>
+                                <li data-translate="experience.job6.achievement3">Implementación de APIs REST y SOAP para integraciones</li>
+                                <li data-translate="experience.job6.achievement4">Enfoque en satisfacción del cliente y calidad del producto</li>
+                            </ul>
+                        </div>
+                        <ul class="experience-tech">
+                            <li>PHP (Laravel, Prado)</li>
+                            <li>JavaScript</li>
+                            <li>PostgreSQL</li>
+                            <li>API REST</li>
+                            <li>API SOAP</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Educación -->
+    <section id="educacion" class="education">
+        <div class="container">
+            <h2 class="section-title" data-translate="education.title">Formación Académica</h2>
+            <div class="education-grid">
+                <div class="education-card primary-card">
+                    <div class="education-icon">🎓</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.degree1.title">Ingeniería de Sistemas</h3>
+                        <h4 class="education-institution" data-translate="education.degree1.institution">I.U CESMAG</h4>
+                        <span class="education-period" data-translate="education.degree1.period">2015 - 2020</span>
+                    </div>
+                    <p class="education-description" data-translate="education.degree1.description">
+                        Formación integral en desarrollo de software, arquitectura de sistemas, 
+                        bases de datos, redes y gestión de proyectos tecnológicos.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag" data-translate="education.degree1.skill1">Ingeniería de Software</span>
+                        <span class="skill-tag" data-translate="education.degree1.skill2">Arquitectura de Sistemas</span>
+                        <span class="skill-tag" data-translate="education.degree1.skill3">Bases de Datos</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">💻</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.course1.title">Desarrollo Web Moderno</h3>
+                        <h4 class="education-institution" data-translate="education.course1.institution">Fedesoft - Talento 4.0</h4>
+                        <span class="education-period" data-translate="education.course1.period">2021 - 2022</span>
+                    </div>
+                    <p class="education-description" data-translate="education.course1.description">
+                        Especialización en desarrollo de aplicaciones web modernas con NodeJs y 
+                        tecnologías de vanguardia.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">APIs REST</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">📱</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.course2.title">Desarrollo Móvil Android</h3>
+                        <h4 class="education-institution" data-translate="education.course2.institution">Valkel & Johnson</h4>
+                        <span class="education-period" data-translate="education.course2.period">2020 - 2021</span>
+                    </div>
+                    <p class="education-description" data-translate="education.course2.description">
+                        Formación especializada en desarrollo de aplicaciones móviles nativas 
+                        para la plataforma Android.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag">Android Studio</span>
+                        <span class="skill-tag">Java/Kotlin</span>
+                        <span class="skill-tag">Mobile UI</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">🚀</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.course3.title">Metodologías Ágiles</h3>
+                        <h4 class="education-institution" data-translate="education.course3.institution">Scrum Agile Institute</h4>
+                        <span class="education-period" data-translate="education.course3.period">2021 - 2022</span>
+                    </div>
+                    <p class="education-description" data-translate="education.course3.description">
+                        Certificación como Scrum Developer con enfoque en metodologías ágiles 
+                        y gestión de proyectos de software.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag">Scrum</span>
+                        <span class="skill-tag">Agile</span>
+                        <span class="skill-tag">Team Work</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">☁️</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.course4.title">Arquitectura Cloud</h3>
+                        <h4 class="education-institution" data-translate="education.course4.institution">BDG Institute</h4>
+                        <span class="education-period" data-translate="education.course4.period">2022 - 2023</span>
+                    </div>
+                    <p class="education-description" data-translate="education.course4.description">
+                        Especialización en arquitectura de software en la nube y servicios 
+                        distribuidos modernos.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag" data-translate="education.course4.skill1">Cloud Computing</span>
+                        <span class="skill-tag" data-translate="education.course4.skill2">Microservicios</span>
+                        <span class="skill-tag">DevOps</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">📚</div>
+                    <div class="education-header">
+                        <h3 class="education-title" data-translate="education.course5.title">Tecnologías Web</h3>
+                        <h4 class="education-institution">SENA</h4>
+                        <span class="education-period" data-translate="education.course5.period">2020 - 2021</span>
+                    </div>
+                    <p class="education-description" data-translate="education.course5.description">
+                        Cursos especializados en programación web, bases de datos y servicio 
+                        al cliente para desarrollo integral.
+                    </p>
+                    <div class="education-skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag" data-translate="education.course5.skill3">Customer Service</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-translate="skills.title">Stack Tecnológico</h2>
+            <div class="skills-grid">
+                <!-- Columna 1: Backend -->
+                <div class="skill-column">
+                    <div class="column-header">
+                        <i class="fas fa-server"></i>
+                        <h3 data-translate="skills.backend">Backend</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Golang</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">PHP</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Node.js</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">API REST</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Frontend -->
+                <div class="skill-column">
+                    <div class="column-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3 data-translate="skills.frontend">Frontend</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Angular</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Vue.js</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML/CSS</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 3: Bases de Datos -->
+                <div class="skill-column">
+                    <div class="column-header">
+                        <i class="fas fa-database"></i>
+                        <h3 data-translate="skills.database">Bases de Datos</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">PostgreSQL</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">MySQL</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">MongoDB</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Redis</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 4: DevOps & Cloud -->
+                <div class="skill-column">
+                    <div class="column-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3 data-translate="skills.devops">DevOps & Cloud</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Docker</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Azure DevOps</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">AWS</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Kubernetes</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-translate="contact.title">Contacto</h2>
+            <div class="contact-content-center">
+                <div class="contact-info">
+                    <div class="contact-items-grid">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <p data-translate="contact.email">Email</p>
+                                <a href="mailto:danny.argoty@hotmail.com">danny.argoty@hotmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p data-translate="contact.phone">Teléfono</p>
+                                <a href="tel:+573136606469">(57) 311 660 04 69</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p data-translate="contact.location">Ubicación</p>
+                                <p data-translate="contact.address">Valle del Cauca, Colombia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/danny-argoty/" title="LinkedIn" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/dannyargoty88" title="GitHub" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year">2026</span> Danny Jhoan Argoty B. | Ingeniero de Sistemas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
